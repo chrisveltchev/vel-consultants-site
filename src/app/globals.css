@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f8f9fb;
+  --foreground: #102239;
+  --card: #ffffff;
+  --muted: #53657c;
+  --line: #dce4ef;
+  --primary: #2f3d58;
+  --primary-strong: #202f49;
+  --accent: #1fb3d3;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-primary: var(--primary);
+  --color-primary-strong: var(--primary-strong);
+  --color-accent: var(--accent);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+a {
+  transition: color 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.container-shell {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 80rem;
+  padding-inline: 1.25rem;
+}
+
+.section-pad {
+  padding-block: 4.5rem;
+}
+
+.glass-panel {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.95), rgba(250, 252, 255, 0.9));
+  border: 1px solid var(--line);
+  box-shadow: 0 14px 40px rgba(15, 37, 69, 0.08);
+}
+
+.hover-lift {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(15, 37, 69, 0.12);
+}
+
+@media (max-width: 768px) {
+  .section-pad {
+    padding-block: 3.5rem;
+  }
+}
